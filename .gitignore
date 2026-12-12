@@ -1,0 +1,9 @@
+_site
+.sass-cache
+.jekyll-cache
+.jekyll-metadata
+vendor
+node_modules
+
+# Source deck and other working files stay out of the repository.
+*.pptx
