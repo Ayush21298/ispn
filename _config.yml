@@ -1,0 +1,35 @@
+# ISPN — Indian Students & Professional Network
+#
+# Published by GitHub Pages at https://ayushpatel.com/ispn/ as a project site:
+# the account's main site (ayush21298.github.io) owns the ayushpatel.com
+# domain, and every other repository with Pages enabled is served under
+# /<repository-name>/ on that same domain.
+#
+# The repository must stay named "ispn": the pages link to /ispn/... directly,
+# and `baseurl` below has to match the repository name.
+
+title: "ISPN — Indian Students & Professional Network"
+description: >-
+  ISPN Digital Talent & Network Hub: a unified, permission-controlled database
+  connecting Indian students, job seekers and field experts in Korea with
+  universities, employers and Indian industry.
+author: Ayush Patel
+
+url: https://ayushpatel.com
+baseurl: /ispn
+
+timezone: Asia/Seoul
+lang: en
+
+# jekyll-sitemap writes /ispn/sitemap.xml on every build. Pages opt out with
+# `sitemap: false` in their front matter (the portal preview does).
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - vendor/
+  - node_modules/
